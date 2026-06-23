@@ -35,9 +35,9 @@
   /* Toolbar */
   .toolbar{display:flex;flex-direction:column;gap:12px;margin-bottom:18px}
   .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-  .search{flex:1;min-width:0;position:relative}
-  .search input{width:100%;padding:11px 14px 11px 38px;border:1px solid var(--line);border-radius:12px;background:var(--card);font:inherit;color:var(--ink)}
-  .search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ink-soft)}
+  .search{flex:1;min-width:0;position:relative;display:flex;align-items:center}
+  .search input{width:100%;padding:11px 38px 11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);font:inherit;color:var(--ink)}
+  .search svg{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--ink-soft)}
   .chips{display:flex;gap:8px;flex-wrap:wrap}
   .chip{border:1px solid var(--line);background:transparent;color:var(--ink-soft);font:inherit;font-size:.88rem;font-weight:600;padding:7px 14px;border-radius:999px;cursor:pointer;transition:.15s}
   .chip[aria-pressed="true"]{background:var(--maroon);border-color:var(--maroon);color:#fff}
