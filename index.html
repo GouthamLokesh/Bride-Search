@@ -36,8 +36,7 @@
   .toolbar{display:flex;flex-direction:column;gap:12px;margin-bottom:18px}
   .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
   .search{flex:1;min-width:0;position:relative;display:flex;align-items:center}
-  .search input{width:100%;padding:11px 38px 11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);font:inherit;color:var(--ink)}
-  .search svg{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--ink-soft)}
+  .search input{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);font:inherit;color:var(--ink)}
   .chips{display:flex;gap:8px;flex-wrap:wrap}
   .chip{border:1px solid var(--line);background:transparent;color:var(--ink-soft);font:inherit;font-size:.88rem;font-weight:600;padding:7px 14px;border-radius:999px;cursor:pointer;transition:.15s}
   .chip[aria-pressed="true"]{background:var(--maroon);border-color:var(--maroon);color:#fff}
@@ -140,7 +139,6 @@
         Add prospect
       </button>
       <div class="search">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3" stroke-linecap="round"/></svg>
         <input type="text" id="search" placeholder="Search by name, place or education…" aria-label="Search">
       </div>
     </div>
